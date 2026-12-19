@@ -1,0 +1,16 @@
+# =============================================================================
+# CAREERCOMPASS - DATABASE CONFIGURATION TEMPLATE
+# Copy this file to 'db.properties' (or configure via environment variables):
+#   CAREERCOMPASS_DB_URL
+#   CAREERCOMPASS_DB_USER
+#   CAREERCOMPASS_DB_PASSWORD
+# =============================================================================
+
+careercompass.db.url=jdbc:mysql://localhost:3306/careercompass?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&characterEncoding=UTF-8&allowMultiQueries=true
+careercompass.db.user=root
+careercompass.db.password=YOUR_MYSQL_PASSWORD_HERE
+
+# Pool settings
+careercompass.db.pool.maxSize=10
+careercompass.db.pool.minIdle=2
+careercompass.db.pool.timeoutMs=5000
